@@ -38,12 +38,12 @@ document.querySelectorAll('.nav-link').forEach(link => {
 
 /* ---- Dynamic typing effect ---- */
 const phrases = [
-  'MERN Stack Developer',
-  'React.js Enthusiast',
-  'Node.js Developer',
-  'Problem Solver',
-  'DSA Learner',
-  'Full Stack Dev'
+  'Python FastAPI Developer',
+  'GenAI Enthusiast',
+  'LLM & RAG Builder',
+  'FastAPI Backend Dev',
+  'AI Solutions Developer',
+  'Problem Solver'
 ];
 let phraseIdx = 0;
 let charIdx = 0;
