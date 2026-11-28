@@ -692,11 +692,18 @@ ul { list-style: none; }
   margin-bottom: 3rem;
 }
 
+.skills-categories.skills-two-col {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  max-width: 1050px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .skill-category {
   background: #fff;
   border: 1.5px solid var(--border-light);
   border-radius: var(--radius-lg);
-  padding: 2rem 1.5rem;
+  padding: 2.2rem 1.8rem;
   transition: var(--transition);
   text-align: center;
   box-shadow: 0 2px 12px rgba(67,56,202,0.06);
@@ -708,13 +715,20 @@ ul { list-style: none; }
   box-shadow: 0 12px 32px rgba(67,56,202,0.14);
 }
 
-.skill-cat-icon { font-size: 2rem; margin-bottom: 1rem; }
+.skill-cat-icon { font-size: 2.5rem; margin-bottom: 1rem; }
 
 .skill-category h3 {
-  font-size: 1rem;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.skill-cat-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.4rem;
+  line-height: 1.5;
 }
 
 .skill-pills {
